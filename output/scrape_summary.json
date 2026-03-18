@@ -1,0 +1,19 @@
+{
+  "scraped_at_utc": "2026-03-18T17:34:37Z",
+  "source_url": "https://cag.gov.in/en/audit-report",
+  "total_pages": 265,
+  "total_reports": 2645,
+  "csv_path": "output/cag_audit_reports.csv",
+  "json_path": "output/cag_audit_reports.json",
+  "distinct_report_types": [
+    "ADC reports",
+    "Compliance",
+    "Financial",
+    "Performance"
+  ],
+  "distinct_government_types": [
+    "Local Bodies",
+    "State",
+    "Union"
+  ]
+}
